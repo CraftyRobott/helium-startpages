@@ -3,46 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Helium // Start</title>
+  <meta name="theme-color" content="#090909">
+  <title>New Tab</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main class="shell">
-    <header class="topbar">
-      <a class="brand" href="#" aria-label="Helium startpage"><span class="brand-mark">H_</span><span>HELIUM<span class="muted">.SYS</span></span></a>
-      <div class="top-right"><span id="date-label" class="eyebrow"></span><button id="settings-open" class="icon-button" aria-label="Open settings" title="Settings">[ + ]</button></div>
-    </header>
+  <button id="settings-open" class="settings-open" aria-label="Open settings" title="Settings">settings</button>
 
-    <section class="hero module" data-module="clock">
-      <div class="eyebrow">LOCAL SYSTEM TIME</div>
-      <div id="clock" class="clock">00:00<span class="clock-seconds">:00</span></div>
-      <div id="greeting" class="subline">SYSTEM READY // WELCOME BACK</div>
+  <main class="stage">
+    <section class="clock-block module" data-module="clock" aria-label="Current time">
+      <h1 id="clock" class="clock">00:00</h1>
+      <p id="date" class="date"></p>
     </section>
 
-    <section class="search-wrap module" data-module="search">
+    <div class="seam" aria-hidden="true"></div>
+
+    <section class="search-block module" data-module="search">
       <form id="search-form" class="search-form">
-        <label for="search-input" class="prompt">guest@helium:~$</label>
-        <input id="search-input" type="text" autocomplete="off" spellcheck="false" placeholder="enter a search query..." aria-label="Search the web">
-        <button type="submit" class="search-submit">[ RUN ]</button>
+        <input id="search-input" type="text" autocomplete="off" spellcheck="false"
+          placeholder="search the web..." aria-label="Search the web">
+        <button type="submit" aria-label="Search">↵</button>
       </form>
-      <div class="hint">ENTER TO SEARCH <span class="dot">/</span> WEB ACCESS ENABLED</div>
     </section>
 
-    <section class="module shortcuts-section" data-module="shortcuts">
-      <div class="section-heading"><span>~/SHORTCUTS</span><span class="section-meta">QUICK ACCESS</span></div>
-      <div id="shortcuts" class="shortcut-list"></div>
-    </section>
+    <nav id="shortcuts" class="link-container module" data-module="shortcuts" aria-label="Quick links"></nav>
 
-    <section class="module notes-section" data-module="notes">
-      <div class="section-heading"><span>~/SCRATCHPAD</span><span class="section-meta">LOCAL ONLY</span></div>
-      <textarea id="notes" class="notes" rows="3" placeholder="leave yourself a note..."></textarea>
+    <section class="notes-section module" data-module="notes">
+      <textarea id="notes" aria-label="Scratchpad" placeholder="notes..." rows="2"></textarea>
     </section>
-
-    <footer class="footer module" data-module="status">
-      <span><i class="status-light"></i> ALL SYSTEMS NOMINAL</span>
-      <span id="footer-theme">THEME: MONOCHROME</span>
-      <span>HELIUM STARTPAGE <span class="muted">v0.1.0</span></span>
-    </footer>
   </main>
   <script src="app.js"></script>
 </body>
