@@ -13,7 +13,7 @@ button,input,textarea,select{font:inherit}
 .logo-wrap{width:96px;height:96px;margin:0 0 30px;pointer-events:none}
 #app-3d{display:block;width:96px;height:96px;image-rendering:pixelated;image-rendering:crisp-edges;opacity:.96}
 @media(prefers-reduced-motion:reduce){#app-3d{animation:none}}
-.clock-block{text-align:center}
+.clock-block{text-align:center;transform:translateY(-24px)}
 .clock{font-size:clamp(64px,12vw,108px);font-weight:400;letter-spacing:-.085em;line-height:1;margin:0;font-variant-numeric:tabular-nums}
 .date{margin:18px 0 0;color:var(--muted);font-size:13px;letter-spacing:.015em}
 .seam{height:1px;width:100%;max-width:430px;background:var(--line);margin:42px 0 24px}
