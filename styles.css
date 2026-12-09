@@ -63,3 +63,5 @@ button,input,textarea,select{font:inherit}
 .action-button{background:none;border:1px solid var(--line);color:var(--text);padding:9px 12px;font:10px "Silkscreen",monospace;cursor:pointer}
 .settings-bottom{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:9px;padding-top:18px}
 @media(max-width:600px){.settings-open{top:16px;right:16px}.stage{padding-top:80px}.seam{margin:34px 0 20px}.link-container{gap:18px}.theme-grid{grid-template-columns:1fr}.shortcut-edit-row{grid-template-columns:1fr 1fr auto}}
+/* Remove the decorative divider between the clock and search */
+.seam{display:none}
