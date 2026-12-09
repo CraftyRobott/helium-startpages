@@ -117,7 +117,6 @@ const initLogo=()=>{
     // The display size goes through --logo-size so CSS can shrink it
     // on short screens.
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
     canvas.width = 64 * dpr;
     canvas.height = 64 * dpr;
     canvas.style.width = '96px'; canvas.style.height = '96px';
