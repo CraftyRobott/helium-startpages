@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Press+Start+2P&display=swap');
 :root{color-scheme:dark;--bg:#080808;--panel:#0e0e0e;--panel2:#141414;--line:#303030;--line-strong:#555;--text:#ededed;--muted:#858585;--dim:#555;--accent:#fff;--pixel:'Press Start 2P',monospace;--mono:'IBM Plex Mono',monospace}
 :root[data-theme="paper"]{color-scheme:light;--bg:#e8e8e8;--panel:#f4f4f4;--panel2:#dedede;--line:#bcbcbc;--line-strong:#777;--text:#111;--muted:#555;--dim:#888;--accent:#111}
 :root[data-theme="slate"]{color-scheme:dark;--bg:#171717;--panel:#202020;--panel2:#292929;--line:#414141;--line-strong:#686868;--text:#e2e2e2;--muted:#999;--dim:#666;--accent:#f0f0f0}
